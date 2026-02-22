@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Database files
+backend/negotiations.db
+backend/negotiations.db-journal
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build files
+artifacts/
+cache/
+frontend/build/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hardhat
+typechain/
+typechain-types/
+
+# Extra documentation files
+
+DOCUMENT_SYSTEM.md
+
+
+
+IMPLEMENTATION_SUMMARY.md
+INDEX.md
+
+NEGOTIATION_GUIDE.md
+NEGOTIATION_IMPLEMENTATION.md
+QUICK_INSTALL.md
+QUICK_REFERENCE.md
+SUCCESS_SUMMARY.md
+SYSTEM_ANALYSIS.md
+TESTING_CHECKLIST.md
+*.docx
+reset-db.bat
